@@ -1,3 +1,6 @@
+/* This has been tested with the 3.3.12 board manager by expressif only
+   Setup JMRI to use Grid connect adapter with a baud rate of 460,800
+*/
 #include <Arduino.h>
 #include "driver/twai.h"
 
