@@ -1,6 +1,8 @@
 # CanUSB
 An OpenLCB PC to Can bus adaptor using  a ESP32 Devkit 1 30 pin development board. 
 
+## Tested with Version 3.3.12 of the Espressif board manager only. And JMRI version 5.17 which at the time was a test release.
+
 The device requires you to have the following items, to be able to complete the build of the device.
 
 - ESP32 Devkit 1 30 pin development board. [AliExpress Link](https://www.aliexpress.com/item/1005012802947477.html?spm=a2g0o.productlist.main.2.3e8826434J4GWx&algo_pvid=bba59941-5dfd-4e80-83ff-d895db60b0ad&algo_exp_id=bba59941-5dfd-4e80-83ff-d895db60b0ad-1&pdp_ext_f=%7B%22order%22%3A%22274%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&pdp_npi=6%40dis%21GBP%212.89%212.75%21%21%2124.89%2123.69%21%40210393bd17917875410153511e0f43%2112000059380057224%21sea%21UK%214596211013%21X%211%210%21n_tag%3A-29919%3Bd%3A5f38e75e%3Bm03_new_user%3A-29895%3BpisId%3A5000000219610136&curPageLogUid=ijNolJpaH6r0&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005012802947477%7C_p_origin_prod%3A)
